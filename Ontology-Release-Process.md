@@ -1,3 +1,5 @@
+# (DRAFT)
+
 * git releases and tags
 * date-based versioning (vYYYYMMDD)
 * pre-releases for QA
