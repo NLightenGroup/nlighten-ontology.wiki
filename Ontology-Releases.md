@@ -21,6 +21,6 @@ See all the nlighten-ontology releases at https://github.com/NLightenGroup/nligh
 * At this point in time, we are not following a branching scheme for releases.  This is subject to change as needed.
 
 # Creating Releases
-* To create a release, refer to [GitHub's Creating Releases Article](https://help.github.com/articles/creating-releases/).
+* To create a release, refer to [GitHub's Creating Releases](https://help.github.com/articles/creating-releases/) article.
 * After pre-releases are created, email both the NLighten instance administrator and the QA team to notify them that a new ontology release is ready to deploy.
 * For production-ready releases, only the NLighten instance administrator needs to be notified.
