@@ -1,5 +1,8 @@
 Releases of the NLighten Ontology are handled via [GitHub's Releases](https://help.github.com/articles/about-releases/) functionality.
 
+See all the nlighten-ontology releases at https://github.com/NLightenGroup/nlighten-ontology/releases.
+
+
 # Release Versioning
 * Releases and the Git tags they correspond to are named using a chronological versioning scheme. (_vYYYYMMDD_)
     * If more than one release is required in a single day (possible during a QA sprint), an incrementing version number is added after the chronological version number. (_vYYYYMMDD.#_)
@@ -21,5 +24,3 @@ Releases of the NLighten Ontology are handled via [GitHub's Releases](https://he
 * To create a release, refer to [GitHub's Creating Releases Article](https://help.github.com/articles/creating-releases/).
 * After pre-releases are created, email both the NLighten instance administrator and the QA team to notify them that a new ontology release is ready to deploy.
 * For production-ready releases, only the NLighten instance administrator needs to be notified.
-
-See all the nlighten-ontology releases at https://github.com/NLightenGroup/nlighten-ontology/releases.
